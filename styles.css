@@ -1,0 +1,40 @@
+div{
+    
+}
+
+* {
+  font-family:;
+}
+
+div {
+  border-style: solid;
+  border-width: 2px;
+  
+}
+
+
+.id{
+    background-color: yellow;
+    
+}
+span.class{
+    font-style: italic;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    
+}
+#H{
+    width: 33.333%;        
+    margin: 0 auto;         
+    text-align: right;
+
+}
+
+
+body > div > div:nth-child(2) {
+  display: flex;
+  justify-content: right;
+}
